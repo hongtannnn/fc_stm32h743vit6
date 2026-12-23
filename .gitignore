@@ -1,0 +1,17 @@
+# KiCad: lịch sử, file sao lưu, file khóa
+.history/
+*-backups/
+*.lck
+_autosave-*
+fp-info-cache
+*.kicad_prl
+
+# IAR / CubeIDE: file build
+EWARM/*/
+*.dep
+Debug/
+Release/
+
+# Hệ điều hành
+Thumbs.db
+desktop.ini
